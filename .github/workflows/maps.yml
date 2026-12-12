@@ -1,0 +1,29 @@
+name: maps
+on:
+  push:
+    branches: [ig-assets]
+    paths: ['jobs/map-generic/recipes/*.json', 'jobs/map-generic/run.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: maps
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install pillow pyshp pyproj shapely openpyxl
+      # ricette del Map Creator: elabora solo quelle senza risultato
+      - run: python jobs/map-generic/run.py
+        env:
+          MAPTILER_KEY: ${{ secrets.MAPTILER_KEY }}
+      - run: |
+          git config user.name "condoreco-maps"
+          git config user.email "condoreco-maps@users.noreply.github.com"
+          git add jobs/map-generic/out
+          git commit -m "Mappe: risultati" || echo "niente da committare"
+          git pull --rebase && git push
