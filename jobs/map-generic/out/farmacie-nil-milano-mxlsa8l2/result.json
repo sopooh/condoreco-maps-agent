@@ -1,0 +1,124 @@
+{
+ "id": "farmacie-nil-milano-mxlsa8l2",
+ "ok": true,
+ "recipe": {
+  "id": "farmacie-nil-milano-mxlsa8l2",
+  "city": "milano",
+  "title": "Farmacie vicino a casa tua",
+  "kicker": "Servizi",
+  "metric": "farmacie per quartiere",
+  "legend": [
+   "Poche farmacie",
+   "Nella media",
+   "Tante farmacie"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Comune di Milano, Farmacie nel Comune di Milano (DS501, da Open Data Regione Lombardia), ottobre 2026, CC0. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 0,
+  "data": {
+   "url": "https://dati.comune.milano.it/dataset/7e18f0d3-b7f1-49b7-969d-da2c04131dd6/resource/0c9f45b3-373e-4528-ac40-c8e474aad605/download/ds501_farmacie-nel-comune-di-m_dr8f-cz2h_final.csv",
+   "format": "csv",
+   "mode": "count_points",
+   "lat_col": "LATITUDINE",
+   "lon_col": "LONGITUDINE",
+   "per_km2": false,
+   "delimiter": ";"
+  }
+ },
+ "rows_read": 422,
+ "unmatched_sample": [],
+ "coverage": 1.0,
+ "city": "milano",
+ "title": "Farmacie vicino a casa tua",
+ "kicker": "Servizi",
+ "metric": "farmacie per quartiere",
+ "source": "Fonte: Comune di Milano, Farmacie nel Comune di Milano (DS501, da Open Data Regione Lombardia), ottobre 2026, CC0. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  2,
+  6
+ ],
+ "legend": [
+  [
+   "orange",
+   "Poche farmacie"
+  ],
+  [
+   "yellow",
+   "Nella media"
+  ],
+  [
+   "teal",
+   "Tante farmacie"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Buenos Aires - Porta Venezia - Porta Monforte",
+   "value": "28",
+   "raw": 28,
+   "color": "teal"
+  },
+  {
+   "name": "Duomo",
+   "value": "25",
+   "raw": 25,
+   "color": "teal"
+  },
+  {
+   "name": "XXII Marzo",
+   "value": "14",
+   "raw": 14,
+   "color": "teal"
+  },
+  {
+   "name": "Sarpi",
+   "value": "14",
+   "raw": 14,
+   "color": "teal"
+  },
+  {
+   "name": "Brera",
+   "value": "14",
+   "raw": 14,
+   "color": "teal"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Roserio",
+   "value": "0",
+   "raw": 0,
+   "color": "orange"
+  },
+  {
+   "name": "Tre Torri",
+   "value": "0",
+   "raw": 0,
+   "color": "orange"
+  },
+  {
+   "name": "Stephenson",
+   "value": "0",
+   "raw": 0,
+   "color": "orange"
+  },
+  {
+   "name": "Farini",
+   "value": "0",
+   "raw": 0,
+   "color": "orange"
+  },
+  {
+   "name": "Quinto Romano",
+   "value": "1",
+   "raw": 1,
+   "color": "orange"
+  }
+ ],
+ "median": "4",
+ "ranking_note": "Classifiche senza parchi e aree quasi disabitate",
+ "areas_with_data": 88,
+ "areas_total": 88,
+ "map": "map.jpg",
+ "ratio": 0.902
+}
