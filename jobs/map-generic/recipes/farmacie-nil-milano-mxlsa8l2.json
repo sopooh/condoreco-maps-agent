@@ -1,0 +1,24 @@
+{
+ "id": "farmacie-nil-milano-mxlsa8l2",
+ "city": "milano",
+ "title": "Farmacie vicino a casa tua",
+ "kicker": "Servizi",
+ "metric": "farmacie per quartiere",
+ "legend": [
+  "Poche farmacie",
+  "Nella media",
+  "Tante farmacie"
+ ],
+ "high_color": "teal",
+ "source": "Fonte: Comune di Milano, Farmacie nel Comune di Milano (DS501, da Open Data Regione Lombardia), ottobre 2026, CC0. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 0,
+ "data": {
+  "url": "https://dati.comune.milano.it/dataset/7e18f0d3-b7f1-49b7-969d-da2c04131dd6/resource/0c9f45b3-373e-4528-ac40-c8e474aad605/download/ds501_farmacie-nel-comune-di-m_dr8f-cz2h_final.csv",
+  "format": "csv",
+  "mode": "count_points",
+  "lat_col": "LATITUDINE",
+  "lon_col": "LONGITUDINE",
+  "per_km2": false,
+  "delimiter": ";"
+ }
+}
