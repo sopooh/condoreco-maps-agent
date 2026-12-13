@@ -296,6 +296,10 @@ def run(rec):
         # classifiche solo su zone abitate davvero (a Roma ci sono zone archeologiche, parchi, cimiteri)
         min_pop = int(rec.get('min_pop', 8000 if city == 'roma' else 0))
         excl = {norm(x) for x in rec.get('exclude', [])}
+        # Milano: parchi e aree quasi senza abitanti non entrano nelle classifiche
+        if city == 'milano':
+            excl |= {norm(a['name']) for a in areas if re.match(r'(?i)^(parco|giardini|bosco)', a['name'])}
+            excl |= {norm(x) for x in ['Cascina Merlata', 'Ronchetto delle Rane', 'Triulzo Superiore', 'Quintosole', 'Chiaravalle', 'Cantalupa', 'Scalo Romana', 'Ortomercato', 'Assiano', 'Muggiano']}
         ok_rank = lambda k: (not min_pop or (byid[k].get('pop') or 0) >= min_pop) and norm(byid[k]['name']) not in excl
         ranked = sorted(((k, v) for k, v in vals.items() if ok_rank(k)), key=lambda kv: -kv[1])
         def row(k, v):
@@ -307,7 +311,7 @@ def run(rec):
             'source': rec.get('source'), 'thresholds': [t1, t2],
             'legend': [[low, legend[0]], ['yellow', legend[1]], [high, legend[2]]],
             'top': [row(k, v) for k, v in ranked[:5]], 'bottom': [row(k, v) for k, v in ranked[-5:][::-1]],
-            'median': fmt(srt[len(srt) // 2], dec), 'ranking_note': f'Zone con almeno {min_pop:,} abitanti'.replace(',', '.') if min_pop else '', 'areas_with_data': len(vals), 'areas_total': len(areas),
+            'median': fmt(srt[len(srt) // 2], dec), 'ranking_note': f'Zone con almeno {min_pop:,} abitanti'.replace(',', '.') if min_pop else ('Classifiche senza parchi e aree quasi disabitate' if city == 'milano' else ''), 'areas_with_data': len(vals), 'areas_total': len(areas),
             'map': 'map.jpg', 'ratio': round(size[1] / size[0], 3),
         })
     except Exception as ex:
