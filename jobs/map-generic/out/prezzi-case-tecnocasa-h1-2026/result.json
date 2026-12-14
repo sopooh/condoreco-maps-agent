@@ -1,0 +1,128 @@
+{
+ "id": "prezzi-case-tecnocasa-h1-2026",
+ "ok": true,
+ "recipe": {
+  "id": "prezzi-case-tecnocasa-h1-2026",
+  "city": "milano",
+  "title": "Prezzi delle case: dove salgono e dove scendono",
+  "kicker": "PREZZI",
+  "metric": "variazione dei prezzi delle case nel I semestre 2026 (%)",
+  "legend": [
+   "In calo",
+   "Stabili",
+   "In crescita"
+  ],
+  "high_color": "teal",
+  "breaks": [
+   -0.45,
+   0.4
+  ],
+  "decimals": 1,
+  "allow_negative": true,
+  "source": "Fonte: Ufficio Studi Gruppo Tecnocasa, I semestre 2026. Zone ricostruite da Condoreco sui quartieri NIL, confini indicativi. Mappa © MapTiler © OpenStreetMap contributors",
+  "data": {
+   "url": "repo:jobs/map-generic/data_prezzi_tecnocasa_h1_2026.csv",
+   "format": "csv",
+   "mode": "value",
+   "area_col": "nil",
+   "value_col": "variazione",
+   "agg": "last"
+  }
+ },
+ "rows_read": 88,
+ "unmatched_sample": [],
+ "coverage": 1.0,
+ "city": "milano",
+ "title": "Prezzi delle case: dove salgono e dove scendono",
+ "kicker": "PREZZI",
+ "metric": "variazione dei prezzi delle case nel I semestre 2026 (%)",
+ "source": "Fonte: Ufficio Studi Gruppo Tecnocasa, I semestre 2026. Zone ricostruite da Condoreco sui quartieri NIL, confini indicativi. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  -0.45,
+  0.4
+ ],
+ "legend": [
+  [
+   "orange",
+   "In calo"
+  ],
+  [
+   "yellow",
+   "Stabili"
+  ],
+  [
+   "teal",
+   "In crescita"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Pagano",
+   "value": "1,5",
+   "raw": 1.5,
+   "color": "teal"
+  },
+  {
+   "name": "De Angeli - Monte Rosa",
+   "value": "1,5",
+   "raw": 1.5,
+   "color": "teal"
+  },
+  {
+   "name": "Portello",
+   "value": "1,5",
+   "raw": 1.5,
+   "color": "teal"
+  },
+  {
+   "name": "Tre Torri",
+   "value": "1,5",
+   "raw": 1.5,
+   "color": "teal"
+  },
+  {
+   "name": "San Siro",
+   "value": "1,5",
+   "raw": 1.5,
+   "color": "teal"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Lodi - Corvetto",
+   "value": "-1,3",
+   "raw": -1.3,
+   "color": "orange"
+  },
+  {
+   "name": "Rogoredo - Santa Giulia",
+   "value": "-1,3",
+   "raw": -1.3,
+   "color": "orange"
+  },
+  {
+   "name": "Monlue' - Ponte Lambro",
+   "value": "-1,3",
+   "raw": -1.3,
+   "color": "orange"
+  },
+  {
+   "name": "Taliedo - Morsenchio - Q.re Forlanini",
+   "value": "-1,3",
+   "raw": -1.3,
+   "color": "orange"
+  },
+  {
+   "name": "Umbria - Molise - Calvairate",
+   "value": "-1,3",
+   "raw": -1.3,
+   "color": "orange"
+  }
+ ],
+ "median": "-0,2",
+ "ranking_note": "Classifiche senza parchi e aree quasi disabitate",
+ "areas_with_data": 88,
+ "areas_total": 88,
+ "map": "map.jpg",
+ "ratio": 0.902
+}
