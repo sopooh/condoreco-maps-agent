@@ -1,0 +1,121 @@
+{
+ "id": "milano-fermate-metro-mxng00mk",
+ "ok": true,
+ "recipe": {
+  "id": "milano-fermate-metro-mxng00mk",
+  "city": "milano",
+  "title": "Metro: fermate per quartiere",
+  "kicker": "Metropolitana",
+  "metric": "stazioni M1-M5 per quartiere",
+  "legend": [
+   "Nessuna stazione",
+   "Nella media",
+   "Più stazioni"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Comune di Milano, ATM - Fermate linee metropolitane (DS535), 2026. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 0,
+  "data": {
+   "url": "https://dati.comune.milano.it/dataset/b7344a8f-0ef5-424b-a902-f7f06e32dd67/resource/dd6a770a-b321-44f0-b58c-9725d84409bb/download/tpl_metrofermate.geojson",
+   "format": "geojson",
+   "mode": "count_points",
+   "per_km2": false
+  }
+ },
+ "rows_read": 130,
+ "unmatched_sample": [],
+ "coverage": 1.0,
+ "city": "milano",
+ "title": "Metro: fermate per quartiere",
+ "kicker": "Metropolitana",
+ "metric": "stazioni M1-M5 per quartiere",
+ "source": "Fonte: Comune di Milano, ATM - Fermate linee metropolitane (DS535), 2026. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  0,
+  2
+ ],
+ "legend": [
+  [
+   "orange",
+   "Nessuna stazione"
+  ],
+  [
+   "yellow",
+   "Nella media"
+  ],
+  [
+   "teal",
+   "Più stazioni"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Duomo",
+   "value": "10",
+   "raw": 10,
+   "color": "teal"
+  },
+  {
+   "name": "Magenta - S. Vittore",
+   "value": "6",
+   "raw": 6,
+   "color": "teal"
+  },
+  {
+   "name": "Giambellino",
+   "value": "5",
+   "raw": 5,
+   "color": "teal"
+  },
+  {
+   "name": "Q.re Gallaratese - Q.re San Leonardo - Lampugnano",
+   "value": "5",
+   "raw": 5,
+   "color": "teal"
+  },
+  {
+   "name": "Buenos Aires - Porta Venezia - Porta Monforte",
+   "value": "4",
+   "raw": 4,
+   "color": "teal"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Adriano",
+   "value": "0",
+   "raw": 0,
+   "color": "yellow"
+  },
+  {
+   "name": "Rogoredo - Santa Giulia",
+   "value": "0",
+   "raw": 0,
+   "color": "yellow"
+  },
+  {
+   "name": "Maggiore - Musocco - Certosa",
+   "value": "0",
+   "raw": 0,
+   "color": "yellow"
+  },
+  {
+   "name": "Bovisa",
+   "value": "0",
+   "raw": 0,
+   "color": "yellow"
+  },
+  {
+   "name": "Moncucco - San Cristoforo",
+   "value": "0",
+   "raw": 0,
+   "color": "yellow"
+  }
+ ],
+ "median": "0",
+ "ranking_note": "Classifiche senza parchi e aree quasi disabitate",
+ "areas_with_data": 88,
+ "areas_total": 88,
+ "map": "map.jpg",
+ "ratio": 0.902
+}
