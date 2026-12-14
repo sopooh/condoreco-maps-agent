@@ -280,7 +280,7 @@ def run(rec):
             errs.append('il file non contiene righe')
         if cov < float(rec.get('min_coverage', 0.6)):
             errs.append(f'solo {len(vals)} quartieri su {len(areas)} hanno un dato')
-        if vals and len(set(round(v, 6) for v in vals.values())) < 3:
+        if vals and len(set(round(v, 6) for v in vals.values())) < int(rec.get('min_distinct', 3)):
             errs.append('i valori sono quasi tutti uguali')
         if vals and min(vals.values()) < 0 and not rec.get('allow_negative'):
             errs.append('ci sono valori negativi')
