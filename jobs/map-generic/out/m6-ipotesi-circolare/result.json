@@ -1,0 +1,38 @@
+{
+ "id": "m6-ipotesi-circolare",
+ "ok": false,
+ "recipe": {
+  "id": "m6-ipotesi-circolare",
+  "city": "milano",
+  "title": "M6: i quartieri sull'ipotesi ad anello",
+  "kicker": "METRO M6",
+  "metric": "fermate ipotizzate per quartiere (ipotesi circolare, non ufficiale)",
+  "legend": [
+   "-",
+   "1 fermata ipotizzata",
+   "2 fermate ipotizzate"
+  ],
+  "high_color": "teal",
+  "breaks": [
+   0.5,
+   1.5
+  ],
+  "decimals": 0,
+  "min_coverage": 0.1,
+  "source": "Ipotesi circolare circolata durante il percorso partecipativo del Comune di Milano: tracciato NON ufficiale, ancora da decidere. Elaborazione Condoreco. Mappa © MapTiler © OpenStreetMap contributors",
+  "data": {
+   "url": "repo:jobs/map-generic/data_m6_ipotesi_circolare.csv",
+   "format": "csv",
+   "mode": "value",
+   "area_col": "nil",
+   "value_col": "fermate",
+   "agg": "last"
+  }
+ },
+ "rows_read": 19,
+ "unmatched_sample": [],
+ "coverage": 0.216,
+ "errors": [
+  "i valori sono quasi tutti uguali"
+ ]
+}
