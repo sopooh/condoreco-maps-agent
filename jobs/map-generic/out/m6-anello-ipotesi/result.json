@@ -1,0 +1,129 @@
+{
+ "id": "m6-anello-ipotesi",
+ "ok": true,
+ "recipe": {
+  "id": "m6-anello-ipotesi",
+  "city": "milano",
+  "title": "M6: i quartieri sull'ipotesi ad anello",
+  "kicker": "METRO M6",
+  "metric": "fermate ipotizzate per quartiere (ipotesi circolare, non ufficiale)",
+  "legend": [
+   "-",
+   "1 fermata ipotizzata",
+   "2 fermate ipotizzate"
+  ],
+  "high_color": "teal",
+  "breaks": [
+   0.5,
+   1.5
+  ],
+  "decimals": 0,
+  "min_coverage": 0.1,
+  "source": "Ipotesi circolare circolata durante il percorso partecipativo del Comune di Milano: tracciato NON ufficiale, ancora da decidere. Elaborazione Condoreco. Mappa © MapTiler © OpenStreetMap contributors",
+  "data": {
+   "url": "repo:jobs/map-generic/data_m6_ipotesi_circolare.csv",
+   "format": "csv",
+   "mode": "value",
+   "area_col": "nil",
+   "value_col": "fermate",
+   "agg": "last"
+  },
+  "min_distinct": 2
+ },
+ "rows_read": 19,
+ "unmatched_sample": [],
+ "coverage": 0.216,
+ "city": "milano",
+ "title": "M6: i quartieri sull'ipotesi ad anello",
+ "kicker": "METRO M6",
+ "metric": "fermate ipotizzate per quartiere (ipotesi circolare, non ufficiale)",
+ "source": "Ipotesi circolare circolata durante il percorso partecipativo del Comune di Milano: tracciato NON ufficiale, ancora da decidere. Elaborazione Condoreco. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  0.5,
+  1.5
+ ],
+ "legend": [
+  [
+   "orange",
+   "-"
+  ],
+  [
+   "yellow",
+   "1 fermata ipotizzata"
+  ],
+  [
+   "teal",
+   "2 fermate ipotizzate"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Maciachini - Maggiolina",
+   "value": "2",
+   "raw": 2.0,
+   "color": "teal"
+  },
+  {
+   "name": "Umbria - Molise - Calvairate",
+   "value": "2",
+   "raw": 2.0,
+   "color": "teal"
+  },
+  {
+   "name": "Barona",
+   "value": "2",
+   "raw": 2.0,
+   "color": "teal"
+  },
+  {
+   "name": "Villapizzone - Cagnola - Boldinasco",
+   "value": "2",
+   "raw": 2.0,
+   "color": "teal"
+  },
+  {
+   "name": "Bovisa",
+   "value": "1",
+   "raw": 1.0,
+   "color": "yellow"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Q.re Gallaratese - Q.re San Leonardo - Lampugnano",
+   "value": "1",
+   "raw": 1.0,
+   "color": "yellow"
+  },
+  {
+   "name": "San Siro",
+   "value": "1",
+   "raw": 1.0,
+   "color": "yellow"
+  },
+  {
+   "name": "Forze Armate",
+   "value": "1",
+   "raw": 1.0,
+   "color": "yellow"
+  },
+  {
+   "name": "Bande Nere",
+   "value": "1",
+   "raw": 1.0,
+   "color": "yellow"
+  },
+  {
+   "name": "Lorenteggio",
+   "value": "1",
+   "raw": 1.0,
+   "color": "yellow"
+  }
+ ],
+ "median": "1",
+ "ranking_note": "Classifiche senza parchi e aree quasi disabitate",
+ "areas_with_data": 19,
+ "areas_total": 88,
+ "map": "map.jpg",
+ "ratio": 0.902
+}
