@@ -1,0 +1,124 @@
+{
+ "id": "fermate-bus-tram-nil-mxmv5x1f",
+ "ok": true,
+ "recipe": {
+  "id": "fermate-bus-tram-nil-mxmv5x1f",
+  "city": "milano",
+  "title": "Fermate di bus e tram per km²",
+  "kicker": "Mezzi",
+  "metric": "fermate di superficie per km²",
+  "legend": [
+   "Poche fermate",
+   "Nella media",
+   "Tante fermate"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Comune di Milano, ATM - Fermate linee di superficie urbane (DS534), luglio 2026, CC BY. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 0,
+  "data": {
+   "url": "https://dati.comune.milano.it/dataset/ac494f5d-acd3-4fd3-8cfc-ed24f5c3d923/resource/2a52d51d-66fe-480b-a101-983aa2f6cbc3/download/tpl_fermate.csv",
+   "format": "csv",
+   "mode": "count_points",
+   "lat_col": "LAT_Y_4326",
+   "lon_col": "LONG_X_4326",
+   "per_km2": true,
+   "delimiter": ";"
+  }
+ },
+ "rows_read": 4683,
+ "unmatched_sample": [],
+ "coverage": 1.0,
+ "city": "milano",
+ "title": "Fermate di bus e tram per km²",
+ "kicker": "Mezzi",
+ "metric": "fermate di superficie per km²",
+ "source": "Fonte: Comune di Milano, ATM - Fermate linee di superficie urbane (DS534), luglio 2026, CC BY. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  14.554675174550653,
+  23.273910475502056
+ ],
+ "legend": [
+  [
+   "orange",
+   "Poche fermate"
+  ],
+  [
+   "yellow",
+   "Nella media"
+  ],
+  [
+   "teal",
+   "Tante fermate"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Buenos Aires - Porta Venezia - Porta Monforte",
+   "value": "40",
+   "raw": 39.58987879810566,
+   "color": "teal"
+  },
+  {
+   "name": "Citta' Studi",
+   "value": "38",
+   "raw": 37.57154546970418,
+   "color": "teal"
+  },
+  {
+   "name": "Magenta - S. Vittore",
+   "value": "37",
+   "raw": 37.384739869572144,
+   "color": "teal"
+  },
+  {
+   "name": "XXII Marzo",
+   "value": "37",
+   "raw": 37.228116245957146,
+   "color": "teal"
+  },
+  {
+   "name": "Porta Magenta",
+   "value": "37",
+   "raw": 36.724205190102744,
+   "color": "teal"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Stephenson",
+   "value": "4",
+   "raw": 3.56569285694419,
+   "color": "orange"
+  },
+  {
+   "name": "Figino",
+   "value": "6",
+   "raw": 5.613203128141519,
+   "color": "orange"
+  },
+  {
+   "name": "Tre Torri",
+   "value": "6",
+   "raw": 5.839745829564229,
+   "color": "orange"
+  },
+  {
+   "name": "Monlue' - Ponte Lambro",
+   "value": "7",
+   "raw": 7.221085925907152,
+   "color": "orange"
+  },
+  {
+   "name": "Roserio",
+   "value": "8",
+   "raw": 8.470445847374137,
+   "color": "orange"
+  }
+ ],
+ "median": "20",
+ "ranking_note": "Classifiche senza parchi e aree quasi disabitate",
+ "areas_with_data": 88,
+ "areas_total": 88,
+ "map": "map.jpg",
+ "ratio": 0.902
+}
