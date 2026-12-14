@@ -1,0 +1,21 @@
+{
+ "id": "milano-fermate-metro-mxng00mk",
+ "city": "milano",
+ "title": "Metro: fermate per quartiere",
+ "kicker": "Metropolitana",
+ "metric": "stazioni M1-M5 per quartiere",
+ "legend": [
+  "Nessuna stazione",
+  "Nella media",
+  "Più stazioni"
+ ],
+ "high_color": "teal",
+ "source": "Fonte: Comune di Milano, ATM - Fermate linee metropolitane (DS535), 2026. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 0,
+ "data": {
+  "url": "https://dati.comune.milano.it/dataset/b7344a8f-0ef5-424b-a902-f7f06e32dd67/resource/dd6a770a-b321-44f0-b58c-9725d84409bb/download/tpl_metrofermate.geojson",
+  "format": "geojson",
+  "mode": "count_points",
+  "per_km2": false
+ }
+}
