@@ -289,6 +289,8 @@ def run(rec):
             return res
         srt = sorted(vals.values())
         t1, t2 = srt[len(srt) // 3], srt[2 * len(srt) // 3]
+        if isinstance(rec.get('breaks'), list) and len(rec['breaks']) == 2:  # soglie fisse (es. calo / stabile / crescita)
+            t1, t2 = float(rec['breaks'][0]), float(rec['breaks'][1])
         low, high = ('orange', 'teal') if rec.get('high_color') == 'teal' else ('teal', 'orange')
         cls = {k: (low if v < t1 else ('yellow' if v < t2 else high)) for k, v in vals.items()}
         dec = int(rec.get('decimals', 0))
