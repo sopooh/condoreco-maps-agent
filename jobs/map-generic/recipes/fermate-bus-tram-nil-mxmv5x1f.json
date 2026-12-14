@@ -1,0 +1,24 @@
+{
+ "id": "fermate-bus-tram-nil-mxmv5x1f",
+ "city": "milano",
+ "title": "Fermate di bus e tram per km²",
+ "kicker": "Mezzi",
+ "metric": "fermate di superficie per km²",
+ "legend": [
+  "Poche fermate",
+  "Nella media",
+  "Tante fermate"
+ ],
+ "high_color": "teal",
+ "source": "Fonte: Comune di Milano, ATM - Fermate linee di superficie urbane (DS534), luglio 2026, CC BY. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 0,
+ "data": {
+  "url": "https://dati.comune.milano.it/dataset/ac494f5d-acd3-4fd3-8cfc-ed24f5c3d923/resource/2a52d51d-66fe-480b-a101-983aa2f6cbc3/download/tpl_fermate.csv",
+  "format": "csv",
+  "mode": "count_points",
+  "lat_col": "LAT_Y_4326",
+  "lon_col": "LONG_X_4326",
+  "per_km2": true,
+  "delimiter": ";"
+ }
+}
