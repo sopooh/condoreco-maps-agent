@@ -1,0 +1,33 @@
+{
+ "id": "milano-piste-ciclabili-mxoals9l",
+ "ok": false,
+ "recipe": {
+  "id": "milano-piste-ciclabili-mxoals9l",
+  "city": "milano",
+  "title": "Piste ciclabili: dove la rete è più fitta",
+  "kicker": "Ciclabili",
+  "metric": "metri di itinerari ciclabili per quartiere",
+  "legend": [
+   "Pochi tracciati",
+   "Nella media",
+   "Rete più fitta"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Comune di Milano, Itinerari ciclabili (DS60), Direzione Mobilità Ambiente e Energia, aggiornamento luglio 2025. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 0,
+  "data": {
+   "url": "https://dati.comune.milano.it/dataset/ceda0264-24f3-4869-9a2d-411906f0abab/resource/56515ac3-e260-4ebb-bfce-698347f07e1e/download/bike_ciclabili.geojson",
+   "format": "geojson",
+   "mode": "value",
+   "area_col": "ID_NIL",
+   "value_col": "lunghezza",
+   "agg": "sum"
+  }
+ },
+ "rows_read": 4411,
+ "unmatched_sample": [],
+ "coverage": 0.0,
+ "errors": [
+  "solo 0 quartieri su 88 hanno un dato"
+ ]
+}
