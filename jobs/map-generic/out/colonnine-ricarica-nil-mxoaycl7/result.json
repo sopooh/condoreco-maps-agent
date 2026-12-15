@@ -1,0 +1,124 @@
+{
+ "id": "colonnine-ricarica-nil-mxoaycl7",
+ "ok": true,
+ "recipe": {
+  "id": "colonnine-ricarica-nil-mxoaycl7",
+  "city": "milano",
+  "title": "Colonnine di ricarica per quartiere",
+  "kicker": "Auto elettrica",
+  "metric": "colonnine di ricarica installate",
+  "legend": [
+   "poche colonnine",
+   "nella media",
+   "tante colonnine"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Comune di Milano, Colonnine di ricarica (DS540), CC BY 4.0. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 0,
+  "data": {
+   "url": "https://dati.comune.milano.it/dataset/0c7a321d-6055-4eed-bfb0-9bd2a8dabf88/resource/d9509257-9f88-4729-8905-c92f5bbda35f/download/ricarica_colonnine.csv",
+   "format": "csv",
+   "mode": "value",
+   "area_col": "id_nil",
+   "value_col": "numero_col",
+   "agg": "sum",
+   "delimiter": ";"
+  }
+ },
+ "rows_read": 483,
+ "unmatched_sample": [],
+ "coverage": 0.773,
+ "city": "milano",
+ "title": "Colonnine di ricarica per quartiere",
+ "kicker": "Auto elettrica",
+ "metric": "colonnine di ricarica installate",
+ "source": "Fonte: Comune di Milano, Colonnine di ricarica (DS540), CC BY 4.0. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  5.0,
+  10.0
+ ],
+ "legend": [
+  [
+   "orange",
+   "poche colonnine"
+  ],
+  [
+   "yellow",
+   "nella media"
+  ],
+  [
+   "teal",
+   "tante colonnine"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Duomo",
+   "value": "30",
+   "raw": 30.0,
+   "color": "teal"
+  },
+  {
+   "name": "Brera",
+   "value": "25",
+   "raw": 25.0,
+   "color": "teal"
+  },
+  {
+   "name": "Guastalla",
+   "value": "25",
+   "raw": 25.0,
+   "color": "teal"
+  },
+  {
+   "name": "Magenta - S. Vittore",
+   "value": "23",
+   "raw": 23.0,
+   "color": "teal"
+  },
+  {
+   "name": "De Angeli - Monte Rosa",
+   "value": "22",
+   "raw": 22.0,
+   "color": "teal"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Quinto Romano",
+   "value": "1",
+   "raw": 1.0,
+   "color": "orange"
+  },
+  {
+   "name": "Rogoredo - Santa Giulia",
+   "value": "1",
+   "raw": 1.0,
+   "color": "orange"
+  },
+  {
+   "name": "Ronchetto sul Naviglio - Q.re Lodovico IL Moro",
+   "value": "1",
+   "raw": 1.0,
+   "color": "orange"
+  },
+  {
+   "name": "Adriano",
+   "value": "1",
+   "raw": 1.0,
+   "color": "orange"
+  },
+  {
+   "name": "Monlue' - Ponte Lambro",
+   "value": "1",
+   "raw": 1.0,
+   "color": "orange"
+  }
+ ],
+ "median": "7",
+ "ranking_note": "Classifiche senza parchi e aree quasi disabitate",
+ "areas_with_data": 68,
+ "areas_total": 88,
+ "map": "map.jpg",
+ "ratio": 0.902
+}
