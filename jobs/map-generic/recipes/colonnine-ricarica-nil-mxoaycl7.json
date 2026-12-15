@@ -1,0 +1,24 @@
+{
+ "id": "colonnine-ricarica-nil-mxoaycl7",
+ "city": "milano",
+ "title": "Colonnine di ricarica per quartiere",
+ "kicker": "Auto elettrica",
+ "metric": "colonnine di ricarica installate",
+ "legend": [
+  "poche colonnine",
+  "nella media",
+  "tante colonnine"
+ ],
+ "high_color": "teal",
+ "source": "Fonte: Comune di Milano, Colonnine di ricarica (DS540), CC BY 4.0. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 0,
+ "data": {
+  "url": "https://dati.comune.milano.it/dataset/0c7a321d-6055-4eed-bfb0-9bd2a8dabf88/resource/d9509257-9f88-4729-8905-c92f5bbda35f/download/ricarica_colonnine.csv",
+  "format": "csv",
+  "mode": "value",
+  "area_col": "id_nil",
+  "value_col": "numero_col",
+  "agg": "sum",
+  "delimiter": ";"
+ }
+}
