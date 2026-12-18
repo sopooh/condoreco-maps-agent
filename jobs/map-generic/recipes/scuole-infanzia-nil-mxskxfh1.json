@@ -1,0 +1,24 @@
+{
+ "id": "scuole-infanzia-nil-mxskxfh1",
+ "city": "milano",
+ "title": "Scuole dell'infanzia per quartiere",
+ "kicker": "Con figli piccoli",
+ "metric": "scuole dell'infanzia per NIL",
+ "legend": [
+  "Poche scuole",
+  "Nella media",
+  "Tante scuole"
+ ],
+ "high_color": "teal",
+ "source": "Fonte: Comune di Milano, Istruzione, localizzazione delle scuole dell'Infanzia (ds2782), a.s. 2021/2022. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 0,
+ "data": {
+  "url": "https://dati.comune.milano.it/dataset/ds2782-infogeo-scuole-infanzia-localizzazione-2021-2022/resource/2b0f1588-330a-465e-8fe9-45ae94085989/download/ds2782_dst_an_statistica_totale_scuola-dellinfanzia_2021-2022.csv",
+  "format": "csv",
+  "mode": "count_points",
+  "lat_col": "LAT_Y_4326",
+  "lon_col": "LONG_X_4326",
+  "per_km2": false,
+  "delimiter": ";"
+ }
+}
