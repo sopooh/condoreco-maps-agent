@@ -1,0 +1,37 @@
+name: reel
+on:
+  push:
+    branches: [ig-assets]
+    paths: ['jobs/reel/recipes/*.json', 'jobs/reel/run.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: reel
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter
+      - run: pip install piper-tts==1.3.0
+      # voce italiana del Condor narratore (usata se la ricetta non porta l'audio di ElevenLabs)
+      - uses: actions/cache@v4
+        with:
+          path: jobs/reel/voices
+          key: piper-it-v1
+      - run: |
+          mkdir -p jobs/reel/voices
+          cd jobs/reel/voices
+          [ -f it_IT-paola-medium.onnx ] || python -m piper.download_voices it_IT-paola-medium
+          [ -f it_IT-riccardo-x_low.onnx ] || python -m piper.download_voices it_IT-riccardo-x_low
+      - run: python jobs/reel/run.py
+      - run: |
+          git config user.name "condoreco-maps"
+          git config user.email "condoreco-maps@users.noreply.github.com"
+          git add jobs/reel/out
+          git commit -m "Reel: risultati" || echo "niente da committare"
+          git pull --rebase && git push
