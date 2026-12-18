@@ -1,0 +1,124 @@
+{
+ "id": "scuole-infanzia-nil-mxskxfh1",
+ "ok": true,
+ "recipe": {
+  "id": "scuole-infanzia-nil-mxskxfh1",
+  "city": "milano",
+  "title": "Scuole dell'infanzia per quartiere",
+  "kicker": "Con figli piccoli",
+  "metric": "scuole dell'infanzia per NIL",
+  "legend": [
+   "Poche scuole",
+   "Nella media",
+   "Tante scuole"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Comune di Milano, Istruzione, localizzazione delle scuole dell'Infanzia (ds2782), a.s. 2021/2022. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 0,
+  "data": {
+   "url": "https://dati.comune.milano.it/dataset/ds2782-infogeo-scuole-infanzia-localizzazione-2021-2022/resource/2b0f1588-330a-465e-8fe9-45ae94085989/download/ds2782_dst_an_statistica_totale_scuola-dellinfanzia_2021-2022.csv",
+   "format": "csv",
+   "mode": "count_points",
+   "lat_col": "LAT_Y_4326",
+   "lon_col": "LONG_X_4326",
+   "per_km2": false,
+   "delimiter": ";"
+  }
+ },
+ "rows_read": 304,
+ "unmatched_sample": [],
+ "coverage": 1.0,
+ "city": "milano",
+ "title": "Scuole dell'infanzia per quartiere",
+ "kicker": "Con figli piccoli",
+ "metric": "scuole dell'infanzia per NIL",
+ "source": "Fonte: Comune di Milano, Istruzione, localizzazione delle scuole dell'Infanzia (ds2782), a.s. 2021/2022. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  2,
+  4
+ ],
+ "legend": [
+  [
+   "orange",
+   "Poche scuole"
+  ],
+  [
+   "yellow",
+   "Nella media"
+  ],
+  [
+   "teal",
+   "Tante scuole"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Bande Nere",
+   "value": "13",
+   "raw": 13,
+   "color": "teal"
+  },
+  {
+   "name": "Villapizzone - Cagnola - Boldinasco",
+   "value": "11",
+   "raw": 11,
+   "color": "teal"
+  },
+  {
+   "name": "Niguarda - Ca' Granda - Prato Centenaro - Q.re Fulvio Testi",
+   "value": "10",
+   "raw": 10,
+   "color": "teal"
+  },
+  {
+   "name": "Buenos Aires - Porta Venezia - Porta Monforte",
+   "value": "9",
+   "raw": 9,
+   "color": "teal"
+  },
+  {
+   "name": "Lodi - Corvetto",
+   "value": "9",
+   "raw": 9,
+   "color": "teal"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Ghisolfa",
+   "value": "0",
+   "raw": 0,
+   "color": "orange"
+  },
+  {
+   "name": "Roserio",
+   "value": "0",
+   "raw": 0,
+   "color": "orange"
+  },
+  {
+   "name": "Bicocca",
+   "value": "0",
+   "raw": 0,
+   "color": "orange"
+  },
+  {
+   "name": "Tre Torri",
+   "value": "0",
+   "raw": 0,
+   "color": "orange"
+  },
+  {
+   "name": "Stephenson",
+   "value": "0",
+   "raw": 0,
+   "color": "orange"
+  }
+ ],
+ "median": "3",
+ "ranking_note": "Classifiche senza parchi e aree quasi disabitate",
+ "areas_with_data": 88,
+ "areas_total": 88,
+ "map": "map.jpg",
+ "ratio": 0.902
+}
