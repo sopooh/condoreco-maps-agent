@@ -48,15 +48,19 @@ def tts_piper(text, voice, out):
 
 def chunks(text, maxlen=34):
     # righe brevi da leggere al volo, al massimo due righe per sottotitolo
-    words, lines, cur = text.split(), [], ''
-    for w in words:
-        if cur and len(cur) + 1 + len(w) > maxlen:
-            lines.append(cur); cur = w
-        else:
-            cur = f'{cur} {w}'.strip()
-    if cur:
-        lines.append(cur)
-    return ['\\N'.join(lines[i:i + 2]) for i in range(0, len(lines), 2)]
+    # ogni frase inizia un sottotitolo nuovo, cosi' non si spezza a meta' tra due schermate
+    out = []
+    for sent in re.split(r'(?<=[.!?:])\s+', text.strip()):
+        words, lines, cur = sent.split(), [], ''
+        for w in words:
+            if cur and len(cur) + 1 + len(w) > maxlen:
+                lines.append(cur); cur = w
+            else:
+                cur = f'{cur} {w}'.strip()
+        if cur:
+            lines.append(cur)
+        out += ['\\N'.join(lines[i:i + 2]) for i in range(0, len(lines), 2)]
+    return out
 
 
 def ass_time(t):
@@ -114,10 +118,10 @@ def build(recipe, work, outdir):
         parts.append(part)
         # sottotitoli: la frase della scena divisa in pezzi, tempi proporzionali alla lunghezza
         pieces = chunks(sc['text'])
-        total = sum(len(p) for p in pieces) or 1
+        total = sum(len(p.replace('\\N', ' ')) for p in pieces) or 1
         a = t0 + lead
         for p in pieces:
-            b = a + nd * len(p) / total
+            b = a + nd * len(p.replace('\\N', ' ')) / total
             events.append((a, b, p))
             a = b
         t0 += seg
