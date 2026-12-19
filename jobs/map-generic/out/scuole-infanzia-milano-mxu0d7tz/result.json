@@ -1,0 +1,127 @@
+{
+ "id": "scuole-infanzia-milano-mxu0d7tz",
+ "ok": true,
+ "recipe": {
+  "id": "scuole-infanzia-milano-mxu0d7tz",
+  "city": "milano",
+  "title": "Scuole dell'infanzia per km²",
+  "kicker": "Con bambini",
+  "metric": "scuole dell'infanzia per km²",
+  "legend": [
+   "Poche scuole",
+   "Nella media",
+   "Tante scuole"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Comune di Milano, Istruzione, localizzazione delle scuole dell'Infanzia (ds2782), a.s. 2021/2022, CC BY 4.0. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 1,
+  "data": {
+   "url": "https://dati.comune.milano.it/dataset/9ce2f73b-3188-42ae-86cd-4cec4825f4d7/resource/2b0f1588-330a-465e-8fe9-45ae94085989/download/ds2782_dst_an_statistica_totale_scuola-dellinfanzia_2021-2022.csv",
+   "format": "csv",
+   "mode": "count_points",
+   "lat_col": "LAT_Y_4326",
+   "lon_col": "LONG_X_4326",
+   "per_km2": true,
+   "delimiter": ";",
+   "filter": {
+    "ANNOSCOL": "2021/2022"
+   }
+  }
+ },
+ "rows_read": 304,
+ "unmatched_sample": [],
+ "coverage": 1.0,
+ "city": "milano",
+ "title": "Scuole dell'infanzia per km²",
+ "kicker": "Con bambini",
+ "metric": "scuole dell'infanzia per km²",
+ "source": "Fonte: Comune di Milano, Istruzione, localizzazione delle scuole dell'Infanzia (ds2782), a.s. 2021/2022, CC BY 4.0. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  1.3075230604214638,
+  2.504341905100256
+ ],
+ "legend": [
+  [
+   "orange",
+   "Poche scuole"
+  ],
+  [
+   "yellow",
+   "Nella media"
+  ],
+  [
+   "teal",
+   "Tante scuole"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Corsica",
+   "value": "5,5",
+   "raw": 5.545900229738896,
+   "color": "teal"
+  },
+  {
+   "name": "Bande Nere",
+   "value": "4,9",
+   "raw": 4.87665262163567,
+   "color": "teal"
+  },
+  {
+   "name": "Porta Ticinese - Conca del Naviglio",
+   "value": "4,8",
+   "raw": 4.7781432941966955,
+   "color": "teal"
+  },
+  {
+   "name": "Maciachini - Maggiolina",
+   "value": "4,8",
+   "raw": 4.7730599551505355,
+   "color": "teal"
+  },
+  {
+   "name": "Porta Genova",
+   "value": "4,0",
+   "raw": 4.011186274177819,
+   "color": "teal"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Ghisolfa",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Roserio",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Bicocca",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Tre Torri",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Stephenson",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  }
+ ],
+ "median": "2,0",
+ "ranking_note": "Classifiche senza parchi e aree quasi disabitate",
+ "areas_with_data": 88,
+ "areas_total": 88,
+ "map": "map.jpg",
+ "ratio": 0.902
+}
