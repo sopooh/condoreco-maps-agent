@@ -1,0 +1,27 @@
+{
+ "id": "scuole-infanzia-milano-mxu0d7tz",
+ "city": "milano",
+ "title": "Scuole dell'infanzia per km²",
+ "kicker": "Con bambini",
+ "metric": "scuole dell'infanzia per km²",
+ "legend": [
+  "Poche scuole",
+  "Nella media",
+  "Tante scuole"
+ ],
+ "high_color": "teal",
+ "source": "Fonte: Comune di Milano, Istruzione, localizzazione delle scuole dell'Infanzia (ds2782), a.s. 2021/2022, CC BY 4.0. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 1,
+ "data": {
+  "url": "https://dati.comune.milano.it/dataset/9ce2f73b-3188-42ae-86cd-4cec4825f4d7/resource/2b0f1588-330a-465e-8fe9-45ae94085989/download/ds2782_dst_an_statistica_totale_scuola-dellinfanzia_2021-2022.csv",
+  "format": "csv",
+  "mode": "count_points",
+  "lat_col": "LAT_Y_4326",
+  "lon_col": "LONG_X_4326",
+  "per_km2": true,
+  "delimiter": ";",
+  "filter": {
+   "ANNOSCOL": "2021/2022"
+  }
+ }
+}
