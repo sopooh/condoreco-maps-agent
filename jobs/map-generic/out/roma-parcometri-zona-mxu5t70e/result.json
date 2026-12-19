@@ -1,0 +1,125 @@
+{
+ "id": "roma-parcometri-zona-mxu5t70e",
+ "ok": true,
+ "recipe": {
+  "id": "roma-parcometri-zona-mxu5t70e",
+  "city": "roma",
+  "title": "Roma: dove paghi la sosta",
+  "kicker": "Parcometri",
+  "metric": "parcometri per km²",
+  "legend": [
+   "Pochi parcometri",
+   "Nella media",
+   "Tanti parcometri"
+  ],
+  "high_color": "orange",
+  "source": "Fonte: Roma Capitale, Parcometri (dataset atac-004), file del 31/07/2026. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 1,
+  "data": {
+   "url": "https://dati.comune.roma.it/catalog/it/dataset/b32b19b1-26a4-47e8-98f7-75dcf3ab733b/resource/cc59fbed-cf3d-48d8-814e-a2976eeb5c71/download/20260731-parcometri.csv",
+   "format": "csv",
+   "mode": "count_points",
+   "lat_col": "Latitude",
+   "lon_col": "Longitude",
+   "per_km2": true,
+   "delimiter": ","
+  },
+  "min_pop": 8000
+ },
+ "rows_read": 1412,
+ "unmatched_sample": [],
+ "coverage": 0.994,
+ "city": "roma",
+ "title": "Roma: dove paghi la sosta",
+ "kicker": "Parcometri",
+ "metric": "parcometri per km²",
+ "source": "Fonte: Roma Capitale, Parcometri (dataset atac-004), file del 31/07/2026. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  0.0,
+  0.0
+ ],
+ "legend": [
+  [
+   "teal",
+   "Pochi parcometri"
+  ],
+  [
+   "yellow",
+   "Nella media"
+  ],
+  [
+   "orange",
+   "Tanti parcometri"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Prati",
+   "value": "68,6",
+   "raw": 68.59442435484809,
+   "color": "orange"
+  },
+  {
+   "name": "Tuscolano Nord",
+   "value": "60,8",
+   "raw": 60.812608603456994,
+   "color": "orange"
+  },
+  {
+   "name": "XX Settembre",
+   "value": "58,3",
+   "raw": 58.33343781950125,
+   "color": "orange"
+  },
+  {
+   "name": "Appio",
+   "value": "52,6",
+   "raw": 52.55390530560571,
+   "color": "orange"
+  },
+  {
+   "name": "Trastevere",
+   "value": "45,2",
+   "raw": 45.230784105360655,
+   "color": "orange"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "S. Cornelia",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Cesano",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "La Storta",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Casalotti di Boccea",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Massimina",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  }
+ ],
+ "median": "0,0",
+ "ranking_note": "Zone con almeno 8.000 abitanti",
+ "areas_with_data": 154,
+ "areas_total": 155,
+ "map": "map.jpg",
+ "ratio": 1.047
+}
