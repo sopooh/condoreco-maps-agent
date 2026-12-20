@@ -1,0 +1,24 @@
+{
+ "id": "aree-gioco-km2-milano-mxvfstlg",
+ "city": "milano",
+ "title": "Aree gioco per km² di quartiere",
+ "kicker": "Aree gioco",
+ "metric": "aree gioco per km²",
+ "legend": [
+  "poche aree gioco",
+  "nella media",
+  "tante aree gioco"
+ ],
+ "high_color": "teal",
+ "source": "Fonte: Comune di Milano, Direzione Verde e Ambiente, localizzazione delle aree gioco (DS724), aggiornato a novembre 2026. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 1,
+ "data": {
+  "url": "https://dati.comune.milano.it/dataset/47444653-1f40-4690-8fb3-66deae6647d4/resource/3648e604-1758-40c0-beb2-6d42972a6d94/download/ds724_aree_gioco.csv",
+  "format": "csv",
+  "mode": "count_points",
+  "lat_col": "LAT_Y_4326",
+  "lon_col": "LONG_X_4326",
+  "per_km2": true,
+  "delimiter": ";"
+ }
+}
