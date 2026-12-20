@@ -1,0 +1,125 @@
+{
+ "id": "roma-parcometri-km2-mxvfmij2",
+ "ok": true,
+ "recipe": {
+  "id": "roma-parcometri-km2-mxvfmij2",
+  "city": "roma",
+  "title": "Parcometri per km² a Roma",
+  "kicker": "Sosta a pagamento",
+  "metric": "parcometri per km²",
+  "legend": [
+   "Pochi parcometri",
+   "Nella media",
+   "Tanti parcometri"
+  ],
+  "high_color": "orange",
+  "source": "Fonte: Roma Capitale, Parcometri (dataset atac-004, Roma Servizi per la Mobilità), file del 18/12/2025. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 0,
+  "data": {
+   "url": "https://dati.comune.roma.it/catalog/it/dataset/b32b19b1-26a4-47e8-98f7-75dcf3ab733b/resource/af3152e1-af67-4a2a-962d-b692c194fb0f/download/20251218-parcometri.csv",
+   "format": "csv",
+   "mode": "count_points",
+   "lat_col": "Latitude",
+   "lon_col": "Longitude",
+   "per_km2": true
+  },
+  "min_pop": 8000,
+  "exclude": []
+ },
+ "rows_read": 2104,
+ "unmatched_sample": [],
+ "coverage": 0.994,
+ "city": "roma",
+ "title": "Parcometri per km² a Roma",
+ "kicker": "Sosta a pagamento",
+ "metric": "parcometri per km²",
+ "source": "Fonte: Roma Capitale, Parcometri (dataset atac-004, Roma Servizi per la Mobilità), file del 18/12/2025. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  0.0,
+  0.0
+ ],
+ "legend": [
+  [
+   "teal",
+   "Pochi parcometri"
+  ],
+  [
+   "yellow",
+   "Nella media"
+  ],
+  [
+   "orange",
+   "Tanti parcometri"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Tuscolano Nord",
+   "value": "92",
+   "raw": 92.14031606584393,
+   "color": "orange"
+  },
+  {
+   "name": "Appio",
+   "value": "88",
+   "raw": 87.85130439146029,
+   "color": "orange"
+  },
+  {
+   "name": "S. Lorenzo",
+   "value": "81",
+   "raw": 80.66809069712161,
+   "color": "orange"
+  },
+  {
+   "name": "XX Settembre",
+   "value": "76",
+   "raw": 75.61741939564976,
+   "color": "orange"
+  },
+  {
+   "name": "Prati",
+   "value": "73",
+   "raw": 73.12959290723474,
+   "color": "orange"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "S. Cornelia",
+   "value": "0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Cesano",
+   "value": "0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "La Storta",
+   "value": "0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Casalotti di Boccea",
+   "value": "0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Massimina",
+   "value": "0",
+   "raw": 0.0,
+   "color": "orange"
+  }
+ ],
+ "median": "0",
+ "ranking_note": "Zone con almeno 8.000 abitanti",
+ "areas_with_data": 154,
+ "areas_total": 155,
+ "map": "map.jpg",
+ "ratio": 1.047
+}
