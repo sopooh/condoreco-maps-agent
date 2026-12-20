@@ -1,0 +1,124 @@
+{
+ "id": "aree-gioco-km2-milano-mxvfstlg",
+ "ok": true,
+ "recipe": {
+  "id": "aree-gioco-km2-milano-mxvfstlg",
+  "city": "milano",
+  "title": "Aree gioco per km² di quartiere",
+  "kicker": "Aree gioco",
+  "metric": "aree gioco per km²",
+  "legend": [
+   "poche aree gioco",
+   "nella media",
+   "tante aree gioco"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Comune di Milano, Direzione Verde e Ambiente, localizzazione delle aree gioco (DS724), aggiornato a novembre 2026. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 1,
+  "data": {
+   "url": "https://dati.comune.milano.it/dataset/47444653-1f40-4690-8fb3-66deae6647d4/resource/3648e604-1758-40c0-beb2-6d42972a6d94/download/ds724_aree_gioco.csv",
+   "format": "csv",
+   "mode": "count_points",
+   "lat_col": "LAT_Y_4326",
+   "lon_col": "LONG_X_4326",
+   "per_km2": true,
+   "delimiter": ";"
+  }
+ },
+ "rows_read": 971,
+ "unmatched_sample": [],
+ "coverage": 1.0,
+ "city": "milano",
+ "title": "Aree gioco per km² di quartiere",
+ "kicker": "Aree gioco",
+ "metric": "aree gioco per km²",
+ "source": "Fonte: Comune di Milano, Direzione Verde e Ambiente, localizzazione delle aree gioco (DS724), aggiornato a novembre 2026. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  4.532412454654359,
+  7.553511106201411
+ ],
+ "legend": [
+  [
+   "orange",
+   "poche aree gioco"
+  ],
+  [
+   "yellow",
+   "nella media"
+  ],
+  [
+   "teal",
+   "tante aree gioco"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Umbria - Molise - Calvairate",
+   "value": "17,6",
+   "raw": 17.601572852741846,
+   "color": "teal"
+  },
+  {
+   "name": "Rogoredo - Santa Giulia",
+   "value": "14,2",
+   "raw": 14.153008082608686,
+   "color": "teal"
+  },
+  {
+   "name": "Bande Nere",
+   "value": "13,1",
+   "raw": 13.12944936594219,
+   "color": "teal"
+  },
+  {
+   "name": "Niguarda - Ca' Granda - Prato Centenaro - Q.re Fulvio Testi",
+   "value": "12,5",
+   "raw": 12.469773476454169,
+   "color": "teal"
+  },
+  {
+   "name": "Ghisolfa",
+   "value": "12,4",
+   "raw": 12.35639199384164,
+   "color": "teal"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Roserio",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Stephenson",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Farini",
+   "value": "1,0",
+   "raw": 0.9893890536454117,
+   "color": "orange"
+  },
+  {
+   "name": "Quinto Romano",
+   "value": "1,2",
+   "raw": 1.2140714251242541,
+   "color": "orange"
+  },
+  {
+   "name": "Maggiore - Musocco - Certosa",
+   "value": "1,3",
+   "raw": 1.3191416068483695,
+   "color": "orange"
+  }
+ ],
+ "median": "6,1",
+ "ranking_note": "Classifiche senza parchi e aree quasi disabitate",
+ "areas_with_data": 88,
+ "areas_total": 88,
+ "map": "map.jpg",
+ "ratio": 0.902
+}
