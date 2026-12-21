@@ -1,0 +1,32 @@
+{
+ "id": "reel-mxxmj69l",
+ "title": "Il pacco in portineria",
+ "scenes": [
+  {
+   "clip_url": "https://d3u0tzju9qaucj.cloudfront.net/64b22848-01be-4796-a341-d407ac89527b/01a299ef-bd2b-7d8a-b042-da13c168094f/3157e040-0624-4544-8c83-edede34de55c.mp4",
+   "text": "Al piano terra è arrivato un pacco.",
+   "seconds": 3.1
+  },
+  {
+   "clip_url": "https://d3u0tzju9qaucj.cloudfront.net/64b22848-01be-4796-a341-d407ac89527b/01a299f8-e9f8-78d2-bb8a-8556a76d9e7c/83abfd89-2839-4e6e-9a4b-e71bab5a1dea.mp4",
+   "text": "Ma il nome sull'etichetta non corrisponde.",
+   "seconds": 3.1
+  },
+  {
+   "clip_url": "https://d3u0tzju9qaucj.cloudfront.net/64b22848-01be-4796-a341-d407ac89527b/01a299ef-be7f-7737-b848-ef663aaccae0/9062fa2e-9079-47b3-aa13-616148938577.mp4",
+   "text": "Il portiere controlla e lo mette da parte.",
+   "seconds": 3.1
+  },
+  {
+   "clip_url": "https://d3u0tzju9qaucj.cloudfront.net/64b22848-01be-4796-a341-d407ac89527b/01a299ef-c124-7d08-8493-f65a9f9213fe/32a7ce02-0b05-4f35-bc38-2a1546acae30.mp4",
+   "text": "Regola di palazzo: ritira solo il tuo.",
+   "seconds": 3.1
+  }
+ ],
+ "voice": "it_IT-paola-medium",
+ "cover_card_url": "https://ragltuoxnduohyqigkcg.supabase.co/storage/v1/object/sign/agents-room/0b996b54-6fb0-484f-b36e-96224a44fa9a/reel-mxxmj69l-card.jpg?token=eyJraWQiOiI0ZjdlNTc0ZC05YWQ4LTQ0MDMtODRkYy02MTIxZDUzY2VhODkiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJhZ2VudHMtcm9vbS8wYjk5NmI1NC02ZmIwLTQ4NGYtYjM2ZS05NjIyNGE0NGZhOWEvcmVlbC1teHhtajY5bC1jYXJkLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTc4Nzk3MTksImV4cCI6MTc5Nzk2NjExOX0.dQZuopp-_ZsC8A-wESbaBv0sPTDcoVBkcvaqur4MQGc",
+ "end_text": [
+  "Cerca il tuo palazzo",
+  "condoreco.com"
+ ]
+}
