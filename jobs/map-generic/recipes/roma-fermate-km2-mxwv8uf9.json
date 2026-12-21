@@ -1,0 +1,25 @@
+{
+ "id": "roma-fermate-km2-mxwv8uf9",
+ "city": "roma",
+ "title": "Roma: fermate dei mezzi per km²",
+ "kicker": "Mezzi pubblici",
+ "metric": "fermate del trasporto pubblico per km²",
+ "legend": [
+  "Poche fermate",
+  "Nella media",
+  "Molte fermate"
+ ],
+ "high_color": "teal",
+ "source": "Fonte: Roma Servizi per la Mobilità, Dati del Trasporto Pubblico (GTFS), dati.comune.roma.it, aggiornamento quotidiano. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 0,
+ "data": {
+  "url": "https://dati.comune.roma.it/catalog/dataset/a7dadb4a-66ae-4eff-8ded-a102064702ba/resource/266d82e1-ba53-4510-8a81-370880c4678f/download/rome_static_gtfs.zip",
+  "format": "zip",
+  "zip_file": "stops.txt",
+  "mode": "count_points",
+  "lat_col": "stop_lat",
+  "lon_col": "stop_lon",
+  "per_km2": true
+ },
+ "min_pop": 8000
+}
