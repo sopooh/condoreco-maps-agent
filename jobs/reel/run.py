@@ -106,6 +106,15 @@ def build(recipe, work, outdir):
         nd = duration(narr)
         cd = duration(clip)
         seg = max(nd + lead + 0.45, 2.5)
+        if sc.get('seconds'):
+            # durata fissa dell'inquadratura (Reel da 15 secondi): la voce si accelera un poco se non ci sta
+            seg = float(sc['seconds'])
+            if nd + lead + 0.15 > seg:
+                k = min((nd + lead + 0.15) / seg, 1.35)
+                fast = os.path.join(work, f'narr{i}f.wav')
+                run(['ffmpeg', '-y', '-v', 'error', '-i', narr, '-filter:a', f'atempo={k:.3f}', fast])
+                narr = fast
+                nd = duration(narr)
         hold = max(seg - cd, 0) + 0.1
         amb = '[0:a]volume=0.22,apad[amb]' if has_audio(clip) else f'anullsrc=r=48000:cl=stereo,atrim=0:{seg}[amb]'
         fc = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,"
