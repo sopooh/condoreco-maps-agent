@@ -1,0 +1,24 @@
+{
+ "id": "roma-mercati-rionali-alimentari-mxwv2fnm",
+ "city": "roma",
+ "title": "Roma: posteggi alimentari dei mercati",
+ "kicker": "Spesa sotto casa",
+ "metric": "posteggi alimentari nei mercati rionali per municipio",
+ "legend": [
+  "Pochi posteggi alimentari",
+  "Nella media",
+  "Tanti posteggi alimentari"
+ ],
+ "high_color": "teal",
+ "source": "Fonte: Roma Capitale, Dati sui Mercati Rionali (dicembre 2022), CC BY 4.0. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 0,
+ "data": {
+  "url": "https://dati.comune.roma.it/catalog/it/dataset/e2e30174-ba7f-4319-bf4a-c13f80278c0c/resource/6b22afe1-1b4f-4b08-a44c-531a8e84b10f/download/mercati_rionali_dicembre_2022.csv",
+  "format": "csv",
+  "mode": "value",
+  "area_col": "Municipio",
+  "value_col": " POSTEGGI_ALIMENTARI",
+  "agg": "sum",
+  "delimiter": ";"
+ }
+}
