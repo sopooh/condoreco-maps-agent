@@ -1,0 +1,50 @@
+{
+ "id": "roma-mercati-rionali-posteggi-mxzpy0bi",
+ "ok": false,
+ "recipe": {
+  "id": "roma-mercati-rionali-posteggi-mxzpy0bi",
+  "city": "roma",
+  "title": "Posteggi nei mercati rionali",
+  "kicker": "Mercati",
+  "metric": "posteggi per Municipio",
+  "legend": [
+   "Pochi posteggi",
+   "Nella media",
+   "Tanti posteggi"
+  ],
+  "high_color": "orange",
+  "source": "Fonte: Roma Capitale, Dati sui Mercati Rionali, dicembre 2022. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 0,
+  "data": {
+   "url": "https://dati.comune.roma.it/catalog/it/dataset/e2e30174-ba7f-4319-bf4a-c13f80278c0c/resource/6b22afe1-1b4f-4b08-a44c-531a8e84b10f/download/mercati_rionali_dicembre_2022.csv",
+   "format": "csv",
+   "mode": "value",
+   "area_col": "Municipio",
+   "value_col": "POSTEGGI_TOTALI",
+   "agg": "sum",
+   "delimiter": ";"
+  }
+ },
+ "rows_read": 1003,
+ "unmatched_sample": [
+  "1",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "coverage": 0.0,
+ "errors": [
+  "solo 0 quartieri su 155 hanno un dato"
+ ]
+}
