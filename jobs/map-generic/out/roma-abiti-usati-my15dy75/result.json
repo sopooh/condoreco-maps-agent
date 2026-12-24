@@ -1,0 +1,125 @@
+{
+ "id": "roma-abiti-usati-my15dy75",
+ "ok": true,
+ "recipe": {
+  "id": "roma-abiti-usati-my15dy75",
+  "city": "roma",
+  "title": "Contenitori abiti usati per km²",
+  "kicker": "Servizi",
+  "metric": "contenitori per abiti usati per km²",
+  "legend": [
+   "Pochi contenitori",
+   "Nella media",
+   "Tanti contenitori"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Roma Capitale, Contenitori per gli abiti usati georeferenziati, dati.comune.roma.it, CC BY 4.0. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 1,
+  "data": {
+   "url": "https://dati.comune.roma.it/catalog/dataset/0605f3e5-5aa0-4971-91e3-e92a5115c0e2/resource/75853829-5a93-4e7e-9477-9008c1358e7c/download/40_contenitori-per-gli-abiti-usati-georeferenziati.csv",
+   "format": "csv",
+   "mode": "count_points",
+   "lat_col": "latitude",
+   "lon_col": "longitude",
+   "per_km2": true,
+   "delimiter": ";"
+  },
+  "min_pop": 8000
+ },
+ "rows_read": 1636,
+ "unmatched_sample": [],
+ "coverage": 0.994,
+ "city": "roma",
+ "title": "Contenitori abiti usati per km²",
+ "kicker": "Servizi",
+ "metric": "contenitori per abiti usati per km²",
+ "source": "Fonte: Roma Capitale, Contenitori per gli abiti usati georeferenziati, dati.comune.roma.it, CC BY 4.0. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  0.9440480764335879,
+  4.305829637882678
+ ],
+ "legend": [
+  [
+   "orange",
+   "Pochi contenitori"
+  ],
+  [
+   "yellow",
+   "Nella media"
+  ],
+  [
+   "teal",
+   "Tanti contenitori"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Marconi",
+   "value": "22,4",
+   "raw": 22.3516910314891,
+   "color": "teal"
+  },
+  {
+   "name": "Appio",
+   "value": "17,3",
+   "raw": 17.256506219751127,
+   "color": "teal"
+  },
+  {
+   "name": "Tuscolano Nord",
+   "value": "16,6",
+   "raw": 16.58525689185191,
+   "color": "teal"
+  },
+  {
+   "name": "Gianicolense",
+   "value": "16,2",
+   "raw": 16.167434599344258,
+   "color": "teal"
+  },
+  {
+   "name": "Salario",
+   "value": "13,3",
+   "raw": 13.341601161718057,
+   "color": "teal"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Centro Storico",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "orange"
+  },
+  {
+   "name": "Decima",
+   "value": "0,0",
+   "raw": 0.035494342107124724,
+   "color": "orange"
+  },
+  {
+   "name": "S. Cornelia",
+   "value": "0,1",
+   "raw": 0.055694194222964254,
+   "color": "orange"
+  },
+  {
+   "name": "Ponte Galeria",
+   "value": "0,1",
+   "raw": 0.09316568452515457,
+   "color": "orange"
+  },
+  {
+   "name": "S. Vittorino",
+   "value": "0,1",
+   "raw": 0.10935268461401007,
+   "color": "orange"
+  }
+ ],
+ "median": "2,0",
+ "ranking_note": "Zone con almeno 8.000 abitanti",
+ "areas_with_data": 154,
+ "areas_total": 155,
+ "map": "map.jpg",
+ "ratio": 1.047
+}
