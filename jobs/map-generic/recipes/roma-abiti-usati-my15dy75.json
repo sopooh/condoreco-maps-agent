@@ -1,0 +1,25 @@
+{
+ "id": "roma-abiti-usati-my15dy75",
+ "city": "roma",
+ "title": "Contenitori abiti usati per km²",
+ "kicker": "Servizi",
+ "metric": "contenitori per abiti usati per km²",
+ "legend": [
+  "Pochi contenitori",
+  "Nella media",
+  "Tanti contenitori"
+ ],
+ "high_color": "teal",
+ "source": "Fonte: Roma Capitale, Contenitori per gli abiti usati georeferenziati, dati.comune.roma.it, CC BY 4.0. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 1,
+ "data": {
+  "url": "https://dati.comune.roma.it/catalog/dataset/0605f3e5-5aa0-4971-91e3-e92a5115c0e2/resource/75853829-5a93-4e7e-9477-9008c1358e7c/download/40_contenitori-per-gli-abiti-usati-georeferenziati.csv",
+  "format": "csv",
+  "mode": "count_points",
+  "lat_col": "latitude",
+  "lon_col": "longitude",
+  "per_km2": true,
+  "delimiter": ";"
+ },
+ "min_pop": 8000
+}
