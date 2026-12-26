@@ -1,0 +1,124 @@
+{
+ "id": "fontanelle-km2-my4q5swt",
+ "ok": true,
+ "recipe": {
+  "id": "fontanelle-km2-my4q5swt",
+  "city": "milano",
+  "title": "Fontanelle per km² nel tuo quartiere",
+  "kicker": "Fontanelle",
+  "metric": "fontanelle pubbliche per km²",
+  "legend": [
+   "poche fontanelle",
+   "nella media",
+   "tante fontanelle"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Comune di Milano, Vedovelle (fontanelle) nel Comune di Milano, DS502, dati Metropolitana Milanese, aggiornamento dicembre 2026. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 1,
+  "data": {
+   "url": "https://dati.comune.milano.it/dataset/96e339de-d545-4c0a-8ba4-1f0e0f744082/resource/3a818c30-8a1f-407b-9f41-6703909805bb/download/vedovelle_20261206-233050_final.csv",
+   "format": "csv",
+   "mode": "count_points",
+   "lat_col": "LAT_Y_4326",
+   "lon_col": "LONG_X_4326",
+   "per_km2": true,
+   "delimiter": ";"
+  }
+ },
+ "rows_read": 724,
+ "unmatched_sample": [],
+ "coverage": 1.0,
+ "city": "milano",
+ "title": "Fontanelle per km² nel tuo quartiere",
+ "kicker": "Fontanelle",
+ "metric": "fontanelle pubbliche per km²",
+ "source": "Fonte: Comune di Milano, Vedovelle (fontanelle) nel Comune di Milano, DS502, dati Metropolitana Milanese, aggiornamento dicembre 2026. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  3.4911879337511382,
+  5.8533876609279405
+ ],
+ "legend": [
+  [
+   "orange",
+   "poche fontanelle"
+  ],
+  [
+   "yellow",
+   "nella media"
+  ],
+  [
+   "teal",
+   "tante fontanelle"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Tre Torri",
+   "value": "15,6",
+   "raw": 15.57265554550461,
+   "color": "teal"
+  },
+  {
+   "name": "Tibaldi",
+   "value": "12,7",
+   "raw": 12.709703727688492,
+   "color": "teal"
+  },
+  {
+   "name": "Umbria - Molise - Calvairate",
+   "value": "10,1",
+   "raw": 10.058041630138199,
+   "color": "teal"
+  },
+  {
+   "name": "Porta Vigentina - Porta Lodovica",
+   "value": "9,7",
+   "raw": 9.684075734072783,
+   "color": "teal"
+  },
+  {
+   "name": "Pagano",
+   "value": "9,3",
+   "raw": 9.296777842657383,
+   "color": "teal"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Quinto Romano",
+   "value": "1,2",
+   "raw": 1.2140714251242541,
+   "color": "orange"
+  },
+  {
+   "name": "Roserio",
+   "value": "1,4",
+   "raw": 1.4117409745623561,
+   "color": "orange"
+  },
+  {
+   "name": "Stephenson",
+   "value": "1,8",
+   "raw": 1.782846428472095,
+   "color": "orange"
+  },
+  {
+   "name": "Farini",
+   "value": "2,0",
+   "raw": 1.9787781072908235,
+   "color": "orange"
+  },
+  {
+   "name": "Pta Romana",
+   "value": "2,0",
+   "raw": 1.9930371526395112,
+   "color": "orange"
+  }
+ ],
+ "median": "4,9",
+ "ranking_note": "Classifiche senza parchi e aree quasi disabitate",
+ "areas_with_data": 88,
+ "areas_total": 88,
+ "map": "map.jpg",
+ "ratio": 0.902
+}
