@@ -1,0 +1,47 @@
+{
+ "id": "roma-ville-storiche-my409qk6",
+ "ok": false,
+ "recipe": {
+  "id": "roma-ville-storiche-my409qk6",
+  "city": "roma",
+  "title": "Ville storiche per municipio",
+  "kicker": "Verde",
+  "metric": "ville storiche per municipio",
+  "legend": [
+   "poche ville",
+   "nella media",
+   "molte ville"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Roma Capitale, dati.comune.roma.it, Ville storiche con servizi. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 0,
+  "data": {
+   "url": "https://dati.comune.roma.it/catalog/dataset/7b73515e-81e9-4fb9-9f53-79ea24d1b484/resource/e361778d-95d1-45f5-b208-b52da5ea3f21/download/ville-storiche-con-servizi.csv",
+   "format": "csv",
+   "mode": "ratio",
+   "area_col": "Municipio ",
+   "num_col": "Nome Villa",
+   "den_col": "Nome Villa",
+   "scale": 1,
+   "delimiter": ","
+  },
+  "min_pop": 8000
+ },
+ "rows_read": 36,
+ "unmatched_sample": [
+  "1",
+  "11",
+  "12",
+  "13",
+  "2",
+  "3",
+  "4",
+  "5",
+  "7",
+  "8"
+ ],
+ "coverage": 0.0,
+ "errors": [
+  "solo 0 quartieri su 155 hanno un dato"
+ ]
+}
