@@ -1,0 +1,23 @@
+{
+ "id": "vedovelle-milano-my65lp8p",
+ "city": "milano",
+ "title": "Fontanelle per km² di quartiere",
+ "kicker": "Acqua gratis",
+ "metric": "vedovelle (fontanelle) per km²",
+ "legend": [
+  "Poche fontanelle",
+  "Nella media",
+  "Tante fontanelle"
+ ],
+ "high_color": "teal",
+ "source": "Fonte: Comune di Milano, Vedovelle (fontanelle) nel Comune di Milano (DS502), dato MM, dicembre 2026. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 1,
+ "data": {
+  "url": "https://dati.comune.milano.it/dataset/96e339de-d545-4c0a-8ba4-1f0e0f744082/resource/624c5910-1d2c-4595-a398-9f17c59694f7/download/vedovelle_20261206-233050_final.geojson",
+  "format": "geojson",
+  "mode": "count_points",
+  "lat_col": "LAT_Y_4326",
+  "lon_col": "LONG_X_4326",
+  "per_km2": true
+ }
+}
