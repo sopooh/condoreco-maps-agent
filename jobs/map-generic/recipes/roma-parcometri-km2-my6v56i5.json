@@ -1,0 +1,26 @@
+{
+ "id": "roma-parcometri-km2-my6v56i5",
+ "city": "roma",
+ "title": "Parcometri per km² a Roma",
+ "kicker": "Sosta",
+ "metric": "parcometri per km²",
+ "legend": [
+  "Pochi parcometri",
+  "Nella media",
+  "Tanti parcometri"
+ ],
+ "high_color": "orange",
+ "source": "Fonte: Roma Capitale, dataset Parcometri, file del 24/04/2025, CC BY 4.0. Mappa © MapTiler © OpenStreetMap contributors",
+ "decimals": 1,
+ "data": {
+  "url": "https://dati.comune.roma.it/catalog/it/dataset/b32b19b1-26a4-47e8-98f7-75dcf3ab733b/resource/1b09cb15-77a5-4578-b107-e5f2772b500f/download/20250424-parcometri.csv",
+  "format": "csv",
+  "mode": "count_points",
+  "lat_col": "Latitude",
+  "lon_col": "Longitude",
+  "per_km2": true,
+  "delimiter": ","
+ },
+ "min_pop": 8000,
+ "exclude": []
+}
