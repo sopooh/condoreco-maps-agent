@@ -1,0 +1,125 @@
+{
+ "id": "roma-farmacie-comunali-mye0cksw",
+ "ok": true,
+ "recipe": {
+  "id": "roma-farmacie-comunali-mye0cksw",
+  "city": "roma",
+  "title": "Farmacie comunali per zona",
+  "kicker": "Servizi",
+  "metric": "farmacie comunali per km²",
+  "legend": [
+   "Poche o nessuna",
+   "Nella media",
+   "Tante"
+  ],
+  "high_color": "teal",
+  "source": "Fonte: Roma Capitale, Elenco delle farmacie comunali di Roma (via Open Data Lazio), 2014. Solo farmacie comunali, non tutte le farmacie. Mappa © MapTiler © OpenStreetMap contributors",
+  "decimals": 1,
+  "data": {
+   "url": "https://dati.lazio.it/dataset/3f2f44bf-d87f-4ba0-ad2d-68cf8b92d80b/resource/6f72b272-eba2-46dc-99ae-f7e1b717de38/download/farmaciecomunaliroma.csv",
+   "format": "csv",
+   "mode": "count_points",
+   "lat_col": "Latitude",
+   "lon_col": "Longitude",
+   "per_km2": true
+  },
+  "min_pop": 8000,
+  "exclude": []
+ },
+ "rows_read": 45,
+ "unmatched_sample": [],
+ "coverage": 0.994,
+ "city": "roma",
+ "title": "Farmacie comunali per zona",
+ "kicker": "Servizi",
+ "metric": "farmacie comunali per km²",
+ "source": "Fonte: Roma Capitale, Elenco delle farmacie comunali di Roma (via Open Data Lazio), 2014. Solo farmacie comunali, non tutte le farmacie. Mappa © MapTiler © OpenStreetMap contributors",
+ "thresholds": [
+  0.0,
+  0.0
+ ],
+ "legend": [
+  [
+   "orange",
+   "Poche o nessuna"
+  ],
+  [
+   "yellow",
+   "Nella media"
+  ],
+  [
+   "teal",
+   "Tante"
+  ]
+ ],
+ "top": [
+  {
+   "name": "Osteria del Curato",
+   "value": "1,4",
+   "raw": 1.359895998181581,
+   "color": "teal"
+  },
+  {
+   "name": "Tor Tre Teste",
+   "value": "0,7",
+   "raw": 0.7080672162536961,
+   "color": "teal"
+  },
+  {
+   "name": "Villaggio Giuliano",
+   "value": "0,7",
+   "raw": 0.6848779592798602,
+   "color": "teal"
+  },
+  {
+   "name": "Casalotti di Boccea",
+   "value": "0,7",
+   "raw": 0.6624353289050274,
+   "color": "teal"
+  },
+  {
+   "name": "Centocelle",
+   "value": "0,6",
+   "raw": 0.6274827720674959,
+   "color": "teal"
+  }
+ ],
+ "bottom": [
+  {
+   "name": "Labaro",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "teal"
+  },
+  {
+   "name": "S. Cornelia",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "teal"
+  },
+  {
+   "name": "Cesano",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "teal"
+  },
+  {
+   "name": "Giustiniana",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "teal"
+  },
+  {
+   "name": "La Storta",
+   "value": "0,0",
+   "raw": 0.0,
+   "color": "teal"
+  }
+ ],
+ "median": "0,0",
+ "ranking_note": "Zone con almeno 8.000 abitanti",
+ "areas_with_data": 154,
+ "areas_total": 155,
+ "map": "map.jpg",
+ "ratio": 1.047
+}
